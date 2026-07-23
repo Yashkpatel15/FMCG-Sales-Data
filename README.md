@@ -70,7 +70,7 @@ The dataset includes FMCG sales information such as:
 
 - Build an interactive Power BI Dashboard.
 
-- ## Author
+# Author
 Yash Patel
 
 📧 Email: pyash6218@gmail.com
