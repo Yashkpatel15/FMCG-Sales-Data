@@ -1,1 +1,76 @@
-# FMCG-Sales-Data
+# FMCG Sales Data Analysis & Business Insights (2022–2024)
+
+## Overview
+This project analyzes FMCG (Fast-Moving Consumer Goods) sales data from 2022 to 2024 using Python. The analysis focuses on discovering valuable business insights through data cleaning, exploratory data analysis (EDA), visualization, and statistical techniques. The objective is to help businesses make informed decisions by identifying sales trends, top-performing products, regional performance, inventory status, and promotional effectiveness.
+
+## Project Objectives
+
+- Clean and preprocess the sales dataset.
+- Perform Exploratory Data Analysis (EDA).
+- Analyze yearly and monthly sales trends.
+- Identify top-performing products and categories.
+- Compare sales across different regions and channels.
+- Evaluate the impact of promotional campaigns.
+- Analyze inventory and delivery performance.
+- Generate actionable business insights.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+- ## Dataset
+
+The dataset includes FMCG sales information such as:
+
+- Date
+- Product Name
+- SKU
+- Brand
+- Category
+- Segment
+- Region
+- Sales Channel
+- Unit Price
+- Units Sold
+- Revenue
+- Promotion Status
+- Stock Available
+- Delivery Days
+
+- ## Analysis Performed
+
+- Data Cleaning
+- Missing Value Treatment
+- Duplicate Removal
+- Descriptive Statistics
+- Sales Trend Analysis
+- Category-wise Analysis
+- Brand Performance
+- Regional Analysis
+- Promotion Analysis
+- Inventory Analysis
+- Correlation Analysis
+- Business Recommendations
+
+- ## Key Business Insights
+
+- Identified the best-selling product categories.
+- Compared regional sales performance.
+- Evaluated promotional campaign effectiveness.
+- Analyzed inventory utilization.
+- Identified high-revenue products and brands.
+- Recommended strategies to improve sales and inventory management.
+
+- ## Future Enhancements
+
+- Build an interactive Power BI Dashboard.
+- Develop Machine Learning models for sales forecasting.
+- Deploy the project using Streamlit.
+- Automate reporting using Python.
+
+- 
