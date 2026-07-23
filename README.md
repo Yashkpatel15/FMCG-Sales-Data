@@ -22,6 +22,7 @@ This project analyzes FMCG (Fast-Moving Consumer Goods) sales data from 2022 to 
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
+- power BI
 
 - ## Dataset
 
