@@ -69,8 +69,12 @@ The dataset includes FMCG sales information such as:
 - ## Future Enhancements
 
 - Build an interactive Power BI Dashboard.
-- Develop Machine Learning models for sales forecasting.
-- Deploy the project using Streamlit.
-- Automate reporting using Python.
 
-- 
+- ## Author
+Yash Patel
+
+📧 Email: pyash6218@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/yashpatel158205
+
+💻 GitHub: https://github.com/Yashkpatel15
