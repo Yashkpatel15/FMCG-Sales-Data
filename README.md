@@ -73,7 +73,7 @@ The dataset includes FMCG sales information such as:
 
 - ## Dashboard Preview
 
-[screenshort1.png]()
+[Screenshort1.png](https://github.com/Yashkpatel15/FMCG-Sales-Data/blob/7b092f3475d251f3ccfa4b483c7965e7656d7664/Screenshot%202026-07-27%20164656.png)
 
 # Author
 Yash Patel
